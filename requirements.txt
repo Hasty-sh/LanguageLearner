@@ -1,0 +1,6 @@
+streamlit
+requests
+word2word
+python-Levenshtein
+deep-translator
+unidecode
